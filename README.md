@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there 😁    
 
-<!--
-**Armando-coder-gif/Armando-coder-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on full stack system using many technologies for developing. 
+- 🌱 I’m currently learning AI with Mosh's Course.
+- **Tech**: React, C#, SQL, Postman, TypeScript.
+  
+- 📫 How to reach me: 
+  - email: ajgu2001@gmail.com
+  - linkedIn: [link](https://www.linkedin.com/in/armando-gonz%C3%A1lez-urbina-379764177/)
+  
+- ⚡ Fun fact:
+  * I’m training boxing.
+  * I don’t drink coffee.
+  * **Hobbies**: anime, workout, reading
+  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
